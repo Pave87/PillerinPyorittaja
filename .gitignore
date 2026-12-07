@@ -366,3 +366,6 @@ FodyWeavers.xsd
 **/backups/
 /code_review.md
 /backup.md
+
+
+.claude/
